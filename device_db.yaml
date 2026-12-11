@@ -1753,6 +1753,33 @@ MODULE_LVGESS_PM_TSOOO1:
   info: Power monitoring not implemented
   threads: https://github.com/romasku/tuya-zigbee-switch/pull/354
   store: https://aliexpress.com/item/1005009232955374.html
+MODULE_MOES_MS108ZR_TS130F:
+  human_name: Moes MS-108ZR curtain module (Zigbee + RF)
+  category: module
+  power: mains
+  neutral: required
+  output: relay
+  device_type: router
+  stock_model_name: TS130F
+  stock_manufacturer_name: _TZ3000_1dd0d5yi
+  stock_converter_manufacturer: Moes
+  stock_converter_model: MS-108ZR
+  override_z2m_device: null
+  tuya_module: ZS2S
+  mcu_family: Silabs
+  mcu: EFR32MG21A020F768IM32
+  config_str: 1dd0d5yi;TS130F-MS108ZR;BA4u;LA6i;XA3A0u;CB1B0;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: null
+  stock_image_type: null
+  firmware_image_type: 47119
+  build: yes
+  status: in_progress
+  info: Pinout from stock FW dump. Cover on Silabs untested. RF433 not supported
+  threads: null
+  store: null
 MODULE_MOES_TS0002:
   human_name: Moes ZM-104B-M
   category: module
